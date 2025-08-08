@@ -1,0 +1,1 @@
+web: gunicorn user_profile_project.wsgi:application
